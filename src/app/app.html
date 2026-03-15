@@ -1,0 +1,39 @@
+<article class="container">
+  <div class="form-container">
+    <h2>Create account</h2>
+    <form [formGroup]="form" (ngSubmit)="submit($event)">
+      <div class="field">
+        <label for="username">Username</label>
+        <input
+          id="username"
+          type="text"
+          formControlName="username"
+          autocomplete="none"
+          autofill="none"
+        />
+      </div>
+      <button type="submit">Create account</button>
+    </form>
+  </div>
+</article>
+
+<!-- <article class="container">
+  <div class="form-container">
+    <h2>Create account</h2>
+    <form (ngSubmit)="submit($event)">
+      <div class="field">
+        <label for="username">Username</label>
+        <input
+          id="username"
+          type="text"
+          [formField]="form2.username"
+          autocomplete="none"
+          autofill="none"
+        />
+      </div>
+      <button type="submit">Create account</button>
+    </form>
+  </div>
+
+  <app-debug-panel [form]="form2()" />
+</article> -->
